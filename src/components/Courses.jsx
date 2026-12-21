@@ -1,4 +1,4 @@
-import React from 'react';
+import PropTypes from 'prop-types';
 
 export default function Courses({ imgSrc, name, role, profileLink, playlistLink }) {
   return (
@@ -18,3 +18,11 @@ export default function Courses({ imgSrc, name, role, profileLink, playlistLink 
     </div>
   );
 }
+
+Courses.propTypes = {
+  imgSrc: PropTypes.string,
+  name: PropTypes.string,
+  role: PropTypes.string,
+  profileLink: PropTypes.string,
+  playlistLink: PropTypes.string,
+};

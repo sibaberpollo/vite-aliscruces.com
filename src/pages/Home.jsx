@@ -1,4 +1,3 @@
-import React from 'react';
 import { useParams } from "react-router-dom";
 import { useTranslation } from 'react-i18next';
 import { Helmet } from 'react-helmet';
@@ -63,6 +62,7 @@ function Home() {
                     <iframe
                       width="560"
                       height="315"
+                      loading="lazy"
                       src="https://www.youtube.com/embed/X1CVanLWQHc"
                       title="YouTube video player"
                       frameBorder="0"

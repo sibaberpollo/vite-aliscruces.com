@@ -1,4 +1,4 @@
-import React from 'react';
+import PropTypes from 'prop-types';
 import { useTranslation } from 'react-i18next';
 import { useNavigate, useParams, useLocation } from 'react-router-dom';
 import SocialLinks from './SocialLinks';
@@ -107,3 +107,7 @@ export default function MobileMenu({ menuActive, toggleMenu }) {
   );
   */
 
+MobileMenu.propTypes = {
+  menuActive: PropTypes.bool,
+  toggleMenu: PropTypes.func,
+};

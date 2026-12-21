@@ -1,4 +1,4 @@
-import React from 'react';
+import PropTypes from 'prop-types';
 
 export default function SocialLinks({ className = "social-links" }) {
   const links = [
@@ -36,3 +36,7 @@ export default function SocialLinks({ className = "social-links" }) {
     </ul>
   );
 }
+
+SocialLinks.propTypes = {
+  className: PropTypes.string,
+};

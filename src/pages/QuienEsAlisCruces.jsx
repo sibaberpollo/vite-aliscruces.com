@@ -1,7 +1,6 @@
-import React from 'react';
 import { useTranslation } from 'react-i18next';
 import { Helmet } from 'react-helmet';
-import FeaturedImage from '/images/resources/bio-alis.jpeg';
+const FeaturedImage = '/images/resources/bio-alis.webp';
 
 const BASE_URL = import.meta.env.VITE_BASE_URL;
 
@@ -60,8 +59,8 @@ function QuienEsAlisCruces() {
                             src={FeaturedImage}
                             alt="Alis Cruces"
                             className="w-100"
-                            width={1000}
-                            height={600}
+                            width={1200}
+                            height={800}
                           />
                         </div>
                       )}
@@ -79,8 +78,8 @@ function QuienEsAlisCruces() {
                             src={FeaturedImage}
                             alt="Alis Cruces"
                             className="w-100"
-                            width={1000}
-                            height={600}
+                            width={1200}
+                            height={800}
                           />
                         </div>
                       )}
@@ -114,6 +113,7 @@ function QuienEsAlisCruces() {
                           <iframe
                             width="560"
                             height="315"
+                            loading="lazy"
                             src="https://www.youtube.com/embed/Zsn6YUKaJHQ"
                             title="Biografía de Alis Cruces"
                             frameBorder="0"

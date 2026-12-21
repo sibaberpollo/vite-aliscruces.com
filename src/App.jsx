@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+import { useEffect } from "react";
 import { BrowserRouter as Router, Routes, Route, useParams, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import Home from "./pages/Home";
@@ -8,7 +8,6 @@ import Gracias from "./pages/Gracias";
 import Layout from "./components/Layout";
 import Redirects from "./routes/Redirects";
 import "./i18n";
-import { Helmet } from "react-helmet";
 import ReactGA from "react-ga4";
 
 // Configurar Google Analytics

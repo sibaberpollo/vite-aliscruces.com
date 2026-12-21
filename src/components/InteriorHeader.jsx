@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import MobileMenu from './MobileMenu';
 import Logo from '/images/logo750x750.png';
 import MenuBars from '/images/bars2.png';
