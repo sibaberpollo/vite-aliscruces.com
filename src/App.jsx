@@ -8,10 +8,11 @@ import Gracias from "./pages/Gracias";
 import Layout from "./components/Layout";
 import Redirects from "./routes/Redirects";
 import "./i18n";
-import ReactGA from "react-ga4";
+import { ReactGAImplementation } from "react-ga4";
 
 // Configurar Google Analytics
 const GA_MEASUREMENT_ID = "G-WSJQ1029XJ";
+const ReactGA = new ReactGAImplementation();
 ReactGA.initialize(GA_MEASUREMENT_ID);
 
 // Componente para manejar el cambio de idioma desde la URL
