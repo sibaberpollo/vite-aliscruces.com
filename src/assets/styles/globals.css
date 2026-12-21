@@ -4820,7 +4820,7 @@ iframe#twitter-widget-0 {
 	overflow-y: auto;
 	opacity: 0;
 	visibility: hidden;
-	background-image: url('../images/resources/banner-img2.jpg');
+	background-image: url('/images/resources/banner-img2.jpg');
 	-webkit-transform: translateX(-100%);
 	-moz-transform: translateX(-100%);
 	-ms-transform: translateX(-100%);
@@ -5202,7 +5202,7 @@ iframe#twitter-widget-0 {
 }
 
 .bg5 {
-	background-image: url('../images/BannerAlis.jpg');
+	background-image: url('/images/BannerAlis.jpg');
 }
 
 .video-responsive {
