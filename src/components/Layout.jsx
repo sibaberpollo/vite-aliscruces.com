@@ -16,7 +16,6 @@ export default function Layout({ children, isInteriorPage }) {
             "url": "https://aliscruces.com",
             "image": "https://aliscruces.com/images/resources/bio-alis.jpeg",
             "sameAs": [
-              "https://api.whatsapp.com/send?phone=584244370005",
               "https://www.instagram.com/aliscruces/",
               "https://www.youtube.com/@aliscruces",
               "https://www.patreon.com/AlisCruces"

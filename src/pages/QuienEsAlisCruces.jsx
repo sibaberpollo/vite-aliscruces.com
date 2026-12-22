@@ -41,6 +41,8 @@ function QuienEsAlisCruces() {
                     <div className="blog-info">
                       <h1 className='mb-5'>{t("biography.section_title")}</h1>
 
+                      <p className="mb-4">{t("biography.introduction")}</p>
+
                       {i18n.language === "es" ? (
                         <div className="video-responsive">
                           <iframe
@@ -65,10 +67,14 @@ function QuienEsAlisCruces() {
                         </div>
                       )}
 
-                      <p className='mt-5'>{t("biography.introduction")}</p>
-                      <p>{t("biography.early_years")}</p>
+                      <p className="mt-5">{t("biography.early_years")}</p>
                       <p>{t("biography.education")}</p>
-                      <p>{t("biography.current_work")}</p>
+                      <p>
+                        {t("biography.current_work")}{" "}
+                        <a className="leer-mas" href="https://elsistema.org.ve/noticias/treinta-tres-jovenes-de-el-sistema-brillan-en-segundo-encuentro-regional-orquesta-de-percusion-de-los-llanos/" hrefLang="es">
+                          {t("biography.elsistema_source")}
+                        </a>
+                      </p>
 
                       {/* Renderizar el texto con un enlace usando dangerouslySetInnerHTML */}
                       <p dangerouslySetInnerHTML={{ __html: t("biography.international_performances") }}></p>
