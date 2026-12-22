@@ -128,7 +128,7 @@ function QuienEsAlisCruces() {
                           ></iframe>
                       </div>
                       <div className="compasess-rss listen-dv text-center">
-                        <h3 className="m-4">{t("biography.compasses_rrss")}</h3>
+                        <h3 className="my-4">{t("biography.compasses_rrss")}</h3>
                         <ul>
                           {compassesSocialLinks.map((link, index) => (
                             <li key={index}>
