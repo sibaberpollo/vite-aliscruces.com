@@ -1,7 +1,10 @@
-// src/components/Footer.jsx
+import { useParams } from 'react-router-dom';
 import logo from '/images/logo.png'; // Ajusta el path según tu estructura de archivos
 
 export default function Footer() {
+  const { lang } = useParams();
+  const homeLanguage = lang === 'en' ? 'en' : 'es';
+
   return (
     <footer>
       <div className="container">
@@ -50,7 +53,9 @@ export default function Footer() {
           <div className="row">
             <div className="col-lg-3">
               <div className="btm-logo">
-                <img src={logo} alt="Logo" width={150} height={50} />
+                <a href={`/${homeLanguage}/home`}>
+                  <img src={logo} alt={homeLanguage === 'en' ? 'Alis Cruces — Home' : 'Alis Cruces — Inicio'} width={150} height={50} />
+                </a>
               </div>
             </div>
             <div className="col-lg-9">

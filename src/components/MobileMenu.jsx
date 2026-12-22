@@ -20,7 +20,7 @@ export default function MobileMenu({ menuActive, toggleMenu }) {
   };
 
   return (
-    <div className={`responsive-mobile-menu d-flex flex-wrap align-items-end ${menuActive ? 'active' : ''}`}>
+    <div id="site-menu" className={`responsive-mobile-menu d-flex flex-wrap align-items-end ${menuActive ? 'active' : ''}`}>
       <button onClick={toggleMenu} className="close-menu">
         <i className="fa fa-times"></i>
       </button>

@@ -428,8 +428,32 @@ nav ul ul li a {
 }
 
 .menu-btn {
+	display: inline-grid;
+	place-items: center;
+	width: 44px;
+	height: 44px;
+	margin-right: 8px;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	color: #fff;
+}
+
+.menu-btn:focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: -4px;
+}
+
+.menu-icon {
+	width: 22px;
+	height: 2px;
+	border-radius: 1px;
+	background: currentColor;
+	box-shadow: 0 -6px currentColor, 0 6px currentColor;
+}
+
+.header-content > .social-links {
 	margin-left: auto;
-	margin-right: 25px;
 }
 
 .btn-default {
